@@ -1,0 +1,9 @@
+{
+  "mutation_rate": 0.3,
+  "strategies": [
+    "rephrase",
+    "expand",
+    "simplify",
+    "add_constraints"
+  ]
+}

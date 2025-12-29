@@ -1,0 +1,7 @@
+{
+  "tasks": {
+    "qa": "Answer accurately and concisely.",
+    "coding": "Generate correct and clean code.",
+    "reasoning": "Show logical step-by-step thinking."
+  }
+}

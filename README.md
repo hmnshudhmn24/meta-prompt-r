@@ -1,23 +1,10 @@
----
-language: en
-license: apache-2.0
-pipeline_tag: text-generation
-tags:
-  - prompt-engineering
-  - meta-learning
-  - reinforcement-learning
-  - llm-tools
-  - ai-systems
-model_name: MetaPrompt-R
----
-
-# MetaPrompt-R 🧠⚙️
+# MetaPrompt-R 
 
 **MetaPrompt-R** is a **Level-5 self-optimizing prompt intelligence engine** that automatically evolves and improves prompts using **mutation, reinforcement scoring, and feedback loops**.
 
 Instead of manually engineering prompts, MetaPrompt-R enables **AI to optimize AI**, making it ideal for advanced LLM systems, developer tooling, and research in prompt optimization.
 
----
+
 
 ## 🚀 Key Capabilities
 
@@ -28,7 +15,7 @@ Instead of manually engineering prompts, MetaPrompt-R enables **AI to optimize A
 - 🧠 Prompt Evolution Memory  
 - 🤗 Hugging Face–Ready Inference  
 
----
+
 
 ## 🧠 System Architecture
 
@@ -50,7 +37,7 @@ Optimizer
 Prompt Memory (Evolution History)
 ```
 
----
+
 
 ## 📥 Input Format
 
@@ -62,7 +49,7 @@ Prompt Memory (Evolution History)
 }
 ```
 
----
+
 
 ## 📤 Output Format
 
@@ -74,7 +61,7 @@ Prompt Memory (Evolution History)
 }
 ```
 
----
+
 
 ## 🛠️ Installation & Usage
 
@@ -84,7 +71,7 @@ cd metaprompt-r
 python inference.py
 ```
 
----
+
 
 ## 📁 Project Structure
 
@@ -101,7 +88,7 @@ metaprompt-r/
 └── requirements.txt
 ```
 
----
+
 
 ## 🎯 Use Cases
 
@@ -110,7 +97,7 @@ metaprompt-r/
 - AI developer tools  
 - Meta-learning research  
 
----
+
 
 ## 🔮 Future Improvements
 
@@ -119,12 +106,9 @@ metaprompt-r/
 - Multi-objective rewards
 - Gradio / Spaces UI
 
----
+
 
 ## 📜 License
 
 Apache License 2.0
 
----
-
-**MetaPrompt-R represents the next step toward autonomous prompt intelligence.**
